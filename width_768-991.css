@@ -1,0 +1,166 @@
+@media screen and (max-width: 991px) {
+    .navigation ul a {
+        font-size: 12px;
+    }
+    .mainHeroSec .left h1 {
+        font-size: 43px;
+        line-height: 51px;
+    }
+    .mainHeroSec .left p {
+        line-height: 22px;
+        font-size: 14px;
+    }
+    .mainHeroSec .left .btnBox {
+        width: 63%;
+        padding: 8px 0;
+    }
+    .mainHeroSec .right img:nth-of-type(3) {
+        bottom: 177px;
+        right: -29px;
+    }
+    .mainHeroSec .right img:nth-of-type(4) {
+        bottom: 134px;
+        left: -43px;
+    }
+    .brandLogoAria {
+        row-gap: 20px;
+    }
+    .brandLogoAria img:nth-of-type(1) {
+        width: 45%;
+    }
+    .brandLogoAria img:nth-of-type(2) {
+        width: 45%;
+    }
+    .brandLogoAria img:nth-of-type(3) {
+        width: 45%;
+        margin: auto;
+    }
+
+    /* ========================================= */
+
+    .mainOfferSec {
+        flex-wrap: wrap;
+        row-gap: 20px;
+    }
+
+    .mainOfferSec .box {
+        width: 50%;
+    }
+
+    .mainOfferSec .box .left i {
+        margin-right: 50px;
+    }
+
+    .mainBenefitSec .right ul li {
+        line-height: 27px;
+    }
+    .mainBenefitSec .right h2 {
+        font-size: 29px;
+        line-height: 42px;
+        padding: 8px 0;
+    }
+    .mainStarsSec .left .btnBox {
+        width: 72%;
+        padding: 10px 24px;
+    }
+    .mainStarsSec .numberParentBox .box h3 {
+        font-size: 20px;
+    }
+    .mainStarsSec .numberParentBox .box p {
+        font-size: 14px;
+    }
+    .mainStarsSec .left h2 {
+        font-size: 30px;
+    }
+    .mainFeaturesSec .bottom .box h3 {
+        padding: 15px 0 10px 20px;
+        line-height: 25px;
+        font-size: 19px;
+        font-weight: 500;
+    }
+    .mainFeaturesSec .bottom .box p {
+        padding-left: 20px;
+        line-height: 17px;
+        font-size: 13px;
+    }
+    .mainFeaturesSec .bottom .box .btnBox {
+        margin: 7px 20px 0 20px;
+        padding: 6px;
+        background-color: #adf2d192;
+    }
+    .mainFeaturesSec .bottom .box .btnBox a {
+        color: var(--color1);
+        font-size: 10px;
+    }
+    .mainFeaturesSec .bottom .box .btnBox i {
+        color: var(--color1);
+        padding-left: 3px;
+        font-size: 12px;
+    }
+    .mainFeaturesSec .bottom .box h3 {
+        padding: 9px 0 10px 20px;
+    }
+    .mainFeaturesSec .top h2 {
+        font-size: 30px;
+    }
+    .mainProductSec {
+        row-gap: 30px;
+    }
+    .mainProductSec .box {
+        width: 48%;
+        padding: 25px;
+    }
+    .mainProductSec .box h3 {
+        padding: 20px 0;
+        font-size: 27px;
+    }
+    .mainProductSec .box p {
+        font-size: 20px;
+    }
+    .mainProductSec .box .btnBox {
+        padding: 12px 0;
+        border: 2px solid var(--color1);
+    }
+    .mainBgImgSec {
+        padding: 110px 29px;
+        background-size: cover;
+    }
+    .mainSubscribeSec .columnBox h3 {
+        font-size: 15px;
+    }
+    .mainSubscribeSec .columnBox:nth-of-type(1) p {
+        padding-bottom: 18px;
+        width: 95%;
+        line-height: 23px;
+    }
+    .mainSubscribeSec .columnBox {
+        font-size: 14px;
+    }
+    .mainSubscribeSec .columnBox:nth-of-type(1) .socialBox a {
+        font-size: 20px;
+    }
+    .mainSubscribeSec .columnBox:nth-of-type(2) ul li {
+        line-height: 30px;
+    }
+    .mainSubscribeSec .columnBox:nth-of-type(3) ul li {
+        line-height: 30px;
+    }
+    .mainSubscribeSec .columnBox:nth-of-type(4) {
+        padding-left: 10px;
+    }
+    .mainSubscribeSec .columnBox:nth-of-type(4) .inputBox input {
+        padding: 10px;
+    }
+    .mainSubscribeSec .columnBox:nth-of-type(4) .inputBox .btnBox {
+        padding: 9px 0px;
+    }
+    .mainSubscribeSec .columnBox:nth-of-type(4) .inputBox .btnBox a {
+        font-size: 12px;
+    }
+    .mainSubscribeSec .columnBox:nth-of-type(4) .inputBox .btnBox input {
+        font-size: 12px;
+    }
+    footer p {
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,211 @@
+@media screen and (max-width: 575px) {
+    .mainHeroSec {
+    }
+    .mainHeroSec .left {
+        width: 100%;
+    }
+    .mainHeroSec .right {
+        width: 100%;
+    }
+    .mainHeroSec .left h1 {
+        font-size: 54px;
+        line-height: 72px;
+        text-align: center;
+    }
+    .mainHeroSec .left p {
+        line-height: 24px;
+        font-size: 17px;
+        text-align: center;
+        padding-bottom: 31px;
+    }
+    .mainHeroSec .left .btnBox {
+        width: 100%;
+        padding: 11px 0;
+    }
+    .mainHeroSec .left .btnBox a {
+        font-size: 16px;
+    }
+    .mainHeroSec .left .btnBox i {
+        padding-left: 10px;
+        font-size: 16px;
+    }
+    .mainHeroSec .right .positionAria {
+        width: 77%;
+    }
+    .mainHeroSec .right img:nth-of-type(3) {
+        bottom: 195px;
+        right: -54px;
+    }
+    .mainHeroSec .right img:nth-of-type(4) {
+        bottom: 164px;
+        left: -73px;
+    }
+    .brandLogoAria {
+        width: 100%;
+        row-gap: 20px;
+    }
+    .brandLogoAria img:nth-of-type(1) {
+        width: 45%;
+    }
+    .brandLogoAria img:nth-of-type(2) {
+        width: 45%;
+    }
+    .brandLogoAria img:nth-of-type(3) {
+        width: 45%;
+        margin: auto;
+    }
+
+    /* =============================== */
+    .mainOfferSec {
+        row-gap: 50px;
+    }
+
+    .mainOfferSec .box {
+        flex-direction: column;
+        row-gap: 20px;
+    }
+
+    .mainOfferSec .box .left i {
+        margin-right: 0;
+    }
+
+    .mainBenefitSec .right {
+        width: 100%;
+    }
+    .mainBenefitSec .right ul li i {
+        padding-right: 20px;
+    }
+    .mainBenefitSec .left img {
+        width: 80%;
+        padding-bottom: 30px;
+    }
+    .mainBenefitSec .right h2 {
+        padding: 10px 0;
+    }
+
+    .mainStarsSec {
+        flex-direction: column-reverse;
+        row-gap: 27px;
+    }
+    .mainStarsSec .left {
+        width: 100%;
+    }
+    .mainStarsSec .left h2 {
+        text-align: center;
+        font-size: 28px;
+        line-height: 40px;
+    }
+    .mainStarsSec .left p {
+        text-align: center;
+    }
+    .mainStarsSec .right {
+        width: 100%;
+        text-align: center;
+    }
+    .mainStarsSec .right img {
+        width: 80%;
+        padding-bottom: 50px;
+    }
+    .mainStarsSec .numberParentBox {
+        flex-direction: column;
+        row-gap: 25px;
+    }
+    .mainStarsSec .numberParentBox .box h3 {
+        font-size: 25px;
+    }
+    .mainStarsSec .numberParentBox .box p {
+        font-size: 14px;
+    }
+    .mainStarsSec .left .btnBox {
+        width: 100%;
+    }
+    .mainStarsSec .left .btnBox a {
+        font-size: 14px;
+    }
+    .mainStarsSec .left .btnBox i {
+        font-size: 15px;
+    }
+    .mainFeaturesSec .bottom .box {
+        width: 100%;
+    }
+    .mainFeaturesSec .bottom .box h3 {
+        font-size: 49px;
+        line-height: 53px;
+        padding-bottom: 15px;
+    }
+    .mainFeaturesSec .bottom .box p {
+        line-height: 40px;
+        font-size: 33px;
+    }
+    .mainFeaturesSec .bottom .box .btnBox {
+        margin: 40px 20px 61px 20px;
+        padding: 12px;
+    }
+    .mainFeaturesSec .bottom .box:nth-of-type(1) {
+        order: 0;
+    }
+    .mainFeaturesSec .bottom .box:nth-of-type(2) {
+        order: 1;
+    }
+    .mainFeaturesSec .bottom .box:nth-of-type(3) {
+        order: 2;
+    }
+    .mainFeaturesSec .bottom .box:nth-of-type(4) {
+        order: 3;
+    }
+    .mainFeaturesSec .bottom .box:nth-of-type(5) {
+        order: 5;
+    }
+    .mainFeaturesSec .bottom .box:nth-of-type(6) {
+        order: 4;
+    }
+    .mainFeaturesSec .bottom .box:nth-of-type(7) {
+        order: 7;
+    }
+    .mainFeaturesSec .bottom .box:nth-of-type(8) {
+        order: 6;
+    }
+    .mainProductSec {
+        flex-direction: column;
+        row-gap: 15px;
+    }
+    .mainProductSec .box {
+        width: 100%;
+        padding: 30px;
+        border-color: #a19e9e;
+        transition: 0.5s;
+    }
+    .mainProductSec .box:hover {
+        border: 2px solid var(--color1);
+    }
+    .mainBgImgSec {
+        padding: 51px 0px;
+    }
+    .mainBgImgSec h2 {
+        font-size: 20px;
+        line-height: 29px;
+    }
+    .mainBgImgSec .btnBox a {
+        font-size: 13px;
+    }
+    .mainBgImgSec .btnBox a {
+        font-size: 13px;
+    }
+    .mainBgImgSec .btnBox {
+        padding: 5px 0px;
+        width: 140px;
+    }
+    .mainSubscribeSec .columnBox:nth-of-type(1) p {
+        font-size: 16px;
+        line-height: 24px;
+    }
+    footer p {
+        padding-top: 0;
+    }
+    .hamburger i {
+        display: block;
+    }
+    .navigation {
+        display: none;
+    }
+}

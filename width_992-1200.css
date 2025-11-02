@@ -1,0 +1,94 @@
+@media screen and (max-width: 1200px) {
+    .navigation ul a {
+        font-size: 14px;
+    }
+    .mainHeroSec .right img:nth-of-type(3) {
+        bottom: 222px;
+    }
+    .mainHeroSec .right img:nth-of-type(4) {
+        bottom: 156px;
+        left: -52px;
+    }
+    .mainHeroSec .left h1 {
+        font-size: 52px;
+        line-height: 68px;
+    }
+    .mainHeroSec .left p {
+        padding: 5px 0 20px;
+    }
+    .mainHeroSec .left .btnBox {
+        width: 46%;
+        padding: 12px 0;
+    }
+
+    /* =========================== */
+    .mainOfferSec .box .left i {
+        padding: 10px;
+    }
+    .mainOfferSec .box .right h3 {
+        font-size: 18px;
+    }
+    .mainOfferSec .box .right p {
+        font-size: 14px;
+    }
+    .mainBenefitSec .right h2 {
+        font-size: 30px;
+        line-height: 42px;
+        padding: 20px 0;
+    }
+    .mainStarsSec .left h2 {
+        font-size: 35px;
+        padding: 15px 0;
+        line-height: 53px;
+    }
+    .mainStarsSec .left .btnBox {
+        width: 54%;
+        padding: 13px 24px;
+    }
+    .mainFeaturesSec .bottom .box h3 {
+        padding: 15px 0 10px 25px;
+        line-height: 30px;
+        font-size: 25px;
+        font-weight: 500;
+    }
+    .mainFeaturesSec .bottom .box p {
+        padding-left: 25px;
+        line-height: 19px;
+        font-size: 14px;
+    }
+    .mainFeaturesSec .bottom .box .btnBox {
+        margin: 11px 20px 0 25px;
+        padding: 8px;
+        background-color: #adf2d192;
+    }
+    .mainFeaturesSec .bottom .box .btnBox a {
+        color: var(--color1);
+        font-size: 13px;
+    }
+    .mainFeaturesSec .bottom .box .btnBox i {
+        color: var(--color1);
+        padding-left: 4px;
+        font-size: 14px;
+    }
+    .mainProductSec .box h3 {
+        padding: 12px;
+        font-size: 16px;
+    }
+    .mainProductSec .box .btnBox {
+        width: 100%;
+        padding: 6px 0;
+        border: 1px solid var(--color1);
+    }
+    .mainBgImgSec {
+        padding: 110px 115px;
+    }
+    .mainBgImgSec h2 {
+        padding-bottom: 4px;
+        font-size: 45px;
+        line-height: 55px;
+    }
+    .mainBgImgSec .btnBox {
+        padding: 13px 2px;
+        margin: 20px auto 0px;
+    }
+}

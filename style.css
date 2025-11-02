@@ -1,0 +1,512 @@
+:root {
+    --color1: #06c167;
+    --color2: #f3fcf7;
+}
+
+@font-face {
+    font-family: inter;
+    src: url(./font/Inter-Regular.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    font-family: inter;
+    text-decoration: none;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+/* Hero Section ==================================================================================*/
+.heroSection {
+    background-color: #e8f9f0;
+    padding-bottom: 30px;
+}
+
+.mainHeaderSec {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0 50px;
+}
+
+.logo {
+    color: var(--color1);
+    font-size: 30px;
+}
+
+.hamburger i {
+    font-size: 20px;
+    border: 1px solid var(--color1);
+    padding: 3px;
+    box-sizing: content-box;
+    display: none;
+}
+
+.navigation ul {
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+    text-transform: uppercase;
+    padding-top: 10px;
+}
+
+.navigation ul a {
+    color: #000000;
+    transition: all ease-in-out 0.5s;
+    font-size: 16px;
+}
+
+.navigation ul li:hover a {
+    color: var(--color1);
+}
+
+.navigation ul li::after {
+    content: "";
+    width: 0;
+    height: 3px;
+    background-color: var(--color1);
+    display: block;
+    margin: 2px auto 0;
+    transition: all ease-in-out 0.5s;
+}
+
+.navigation ul li:hover::after {
+    width: 100%;
+}
+
+/* Main Hero Section ================================================================================ */
+
+.mainHeroSec {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    row-gap: 40px;
+    justify-content: space-between;
+}
+
+.mainHeroSec .left {
+    width: 50%;
+}
+
+.mainHeroSec .left h1 {
+    font-size: 61px;
+    line-height: 78px;
+    padding: 20px 0 10px;
+}
+
+.mainHeroSec .left p {
+    font-size: 16px;
+    line-height: 25px;
+    padding: 23px 0 32px;
+}
+
+.mainHeroSec .left .btnBox {
+    background-color: var(--color1);
+    width: 30%;
+    padding: 17px 24px;
+    box-sizing: content-box;
+    text-align: center;
+}
+
+.mainHeroSec .left .btnBox a {
+    color: white;
+}
+
+.mainHeroSec .left .btnBox i {
+    color: white;
+    padding-left: 20px;
+}
+
+.mainHeroSec .right {
+    width: 50%;
+}
+.mainHeroSec .right .positionAria {
+    width: 70%;
+    margin: auto;
+    position: relative;
+}
+
+.mainHeroSec .right img:nth-of-type(1) {
+    width: 100%;
+}
+
+.mainHeroSec .right img:nth-of-type(2) {
+    width: 35%;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+.mainHeroSec .right img:nth-of-type(3) {
+    width: 50%; 
+    position: absolute;
+    bottom: 280px;
+    right: -35px;
+}
+
+.mainHeroSec .right img:nth-of-type(4) {
+    width: 50%;
+    position: absolute;
+    bottom: 210px;
+    left: -67px;
+}
+
+/* Brand Section ==================================================================================== */
+.brandLogoAria {
+    width: 50%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 0;
+}
+
+/* Offer Section ===================================================================================== */
+.mainOfferSec {
+    padding: 50px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.mainOfferSec .box {
+    display: flex;
+    align-items: center;
+}
+
+.mainOfferSec .box .left i {
+    padding: 15px;
+    font-size: 20px;
+    color: var(--color1);
+    box-sizing: content-box;
+    background-color: #d6f5e6ec;
+    margin-right: 15px;
+    border-radius: 5px;
+}
+
+.mainOfferSec .box .right h3 {
+    font-weight: 500;
+    padding-bottom: 5px;
+}
+
+/* Our Benefit Section ========================================================================== */
+.mainBenefitSec {
+    padding: 50px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.mainBenefitSec .left {
+    background-color: #b8f3d696;
+    width: 45%;
+    text-align: center;
+}
+
+.mainBenefitSec .left img {
+    width: 80%;
+    padding-bottom: 50px;
+}
+
+.mainBenefitSec .right {
+    width: 45%;
+}
+
+.mainBenefitSec .right p {
+}
+
+.mainBenefitSec .right h2 {
+    font-size: 50px;
+    padding: 18px 0;
+    line-height: 70px;
+}
+
+.mainBenefitSec .right ul {
+}
+
+.mainBenefitSec .right ul li {
+    line-height: 35px;
+}
+
+.mainBenefitSec .right ul li i {
+    font-size: 20px;
+    color: var(--color1);
+    padding-right: 40px;
+}
+
+/* Our Stars Section ============================================================================== */
+.mainStarsSec {
+    padding: 50px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.mainStarsSec .left {
+    width: 45%;
+}
+.mainStarsSec .left h2 {
+    font-size: 48px;
+    padding: 29px 0;
+    line-height: 72px;
+}
+.mainStarsSec .numberParentBox {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-width: 32%;
+}
+.mainStarsSec .numberParentBox .box {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.mainStarsSec .numberParentBox .box h3 {
+    color: var(--color1);
+    padding-bottom: 10px;
+    font-size: 25px;
+}
+.mainStarsSec .left .btnBox {
+    background-color: var(--color1);
+    width: 50%;
+    padding: 18px 24px;
+    box-sizing: content-box;
+    text-align: center;
+}
+
+.mainStarsSec .left .btnBox a {
+    color: white;
+}
+
+.mainStarsSec .left .btnBox i {
+    color: white;
+    padding-left: 20px;
+}
+
+.mainStarsSec .right {
+    width: 45%;
+    background-color: #b8f3d696;
+    text-align: end;
+}
+.mainStarsSec .right img {
+    width: 80%;
+    padding-bottom: 50px;
+}
+
+/* Our Features Section=========================================================================== */
+.mainFeaturesSec {
+    padding: 50px 0;
+}
+.mainFeaturesSec .top {
+    text-align: center;
+    padding-bottom: 30px;
+}
+.mainFeaturesSec .top h2 {
+    font-size: 40px;
+    padding-top: 10px;
+}
+.mainFeaturesSec .bottom {
+    border: 1px solid var(--color1);
+    display: flex;
+    flex-wrap: wrap;
+}
+.mainFeaturesSec .bottom .box {
+    width: 25%;
+    border: 1px solid var(--color1);
+}
+.mainFeaturesSec .bottom .box img {
+    width: 100%;
+}
+.mainFeaturesSec .bottom .box h3 {
+    padding: 30px 0 10px 25px;
+    line-height: 38px;
+    font-size: 29px;
+    font-weight: 500;
+}
+.mainFeaturesSec .bottom .box p {
+    padding-left: 25px;
+    line-height: 23px;
+    font-size: 17px;
+}
+.mainFeaturesSec .bottom .box .btnBox {
+    margin: 11px 63px 0 25px;
+    padding: 9px;
+    background-color: #adf2d192;
+}
+.mainFeaturesSec .bottom .box .btnBox a {
+    color: var(--color1);
+}
+.mainFeaturesSec .bottom .box .btnBox i {
+    color: var(--color1);
+    padding-left: 10px;
+}
+
+/* Our Product Section ======================================================================== */
+.productHea p {
+    padding-top: 50px;
+}.productHea h2 {
+    font-size: 50px;
+    padding: 20px 0 0;
+}
+.mainProductSec {
+    padding: 50px 0;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.mainProductSec .box {
+    border: 1px solid var(--color1);
+    padding: 15px;
+    text-align: center;
+    width: 24%;
+}
+.mainProductSec .box img {
+    width: 100%;
+}
+.mainProductSec .box .starBox {
+    padding-top: 10px;
+    color: var(--color1);
+}
+.mainProductSec .box h3 {
+    padding: 20px;
+    font-weight: 500;
+}
+.mainProductSec .box p {
+    color: gray;
+}
+.mainProductSec .box p span {
+    color: var(--color1);
+    padding-left: 10px;
+}
+.mainProductSec .box .btnBox {
+    width: 80%;
+    margin: 20px auto;
+    border: 2px solid var(--color1);
+    padding: 12px 0;
+}
+.mainProductSec .box .btnBox a {
+    color: var(--color1);
+}
+.mainProductSec .box .btnBox i {
+    color: var(--color1);
+    padding-left: 15px;
+    box-sizing: content-box;
+}
+
+/* bg Img Section ============================================================= */
+.bgImgSec {
+    padding: 50px 0;
+}
+.mainBgImgSec {
+    background-image: url(./img/bgImg.png);
+    background-repeat: no-repeat;
+    text-align: center;
+    color: white;
+    background-position: center;
+    padding: 90px 167px;
+    background-size: cover;
+}
+.mainBgImgSec h2 {
+    padding-bottom: 20px;
+    font-size: 50px;
+    line-height: 65px;
+}
+.mainBgImgSec .btnBox {
+    width: 200px;
+    background-color: var(--color1);
+    padding: 17px 0px;
+    box-sizing: content-box;
+    text-align: center;
+    margin: 20px auto 50px;
+}
+
+.mainBgImgSec .btnBox a {
+    color: white;
+}
+
+.mainBgImgSec .btnBox i {
+    color: white;
+    padding-left: 10px;
+}
+/* Subscribe Section ================================================================== */
+.mainSubscribeSec {
+    padding: 50px 0;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    row-gap: 50px;
+}
+.mainSubscribeSec .columnBox h3 {
+    padding-bottom: 40px;
+    font-size: 22px;
+}
+
+.mainSubscribeSec .columnBox:nth-of-type(1) {
+    width: 35%;
+}
+.mainSubscribeSec .columnBox:nth-of-type(1) h3 {
+    color: var(--color1);
+}
+.mainSubscribeSec .columnBox:nth-of-type(1) p {
+    padding-bottom: 30px;
+    width: 80%;
+    line-height: 23px;
+}
+.mainSubscribeSec .columnBox:nth-of-type(1) .socialBox a {
+    color: #2a2a2a;
+    font-size: 25px;
+    padding-right: 10px;
+    transition: 0.5s;
+}
+.mainSubscribeSec .columnBox:nth-of-type(1) .socialBox a:hover {
+    color: var(--color1);
+}
+.mainSubscribeSec .columnBox:nth-of-type(2) {
+    width: 15%;
+}
+.mainSubscribeSec .columnBox:nth-of-type(2) ul li {
+    line-height: 35px;
+}
+.mainSubscribeSec .columnBox:nth-of-type(3) {
+    width: 15%;
+}
+.mainSubscribeSec .columnBox:nth-of-type(3) ul li {
+    line-height: 35px;
+}
+.mainSubscribeSec .columnBox:nth-of-type(4) {
+    width: 35%;
+}
+.mainSubscribeSec .columnBox:nth-of-type(4) p {
+    padding-bottom: 20px;
+    line-height: 25px;
+}
+.mainSubscribeSec .columnBox:nth-of-type(4) .inputBox {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.mainSubscribeSec .columnBox:nth-of-type(4) .inputBox input {
+    width: 69%;
+    background-color: #80808040;
+    border: none;
+    outline: none;
+    padding: 15px 10px;
+}
+.mainSubscribeSec .columnBox:nth-of-type(4) .inputBox .btnBox {
+    width: 29%;
+    text-align: center;
+    font-size: 15px;
+    padding: 14px 5px;
+    background-color: var(--color1);
+}
+.mainSubscribeSec .columnBox:nth-of-type(4) .inputBox .btnBox a {
+    color: white;
+}
+footer p {
+    text-align: center;
+    padding: 50px 0;
+}
